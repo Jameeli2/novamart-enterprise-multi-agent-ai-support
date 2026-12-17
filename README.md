@@ -12,7 +12,7 @@
 
 ## 📌 Project Overview
 
-NovaMart is a fictional e-commerce company that receives thousands of customer support requests daily.
+NovaMart is an e-commerce company that receives thousands of customer support requests daily.
 
 Traditional customer support workflows require employees to manually retrieve order information, interpret return policies, determine refund eligibility, and prepare customer responses.
 
