@@ -22,10 +22,6 @@ The solution uses **Amazon Bedrock AgentCore**, the **Strands Agents SDK**, **Am
 
 Five specialised AI agents collaborate to understand requests, retrieve information, evaluate policies, and prepare customer-facing responses.
 
-The project was developed as part of the Udacity AWS AI Engineering learning programme.
-
-> **Project scope:** Educational implementation using fictional customer and order data. Production deployment would require additional security, validation and operational controls.
-
 ---
 
 ## 🎯 Project Objectives
