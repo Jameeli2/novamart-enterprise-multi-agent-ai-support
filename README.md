@@ -454,6 +454,21 @@ Screenshots will be stored in:
 Evidence should include the automated test results and an AWS X-Ray Service Map showing the multi-agent execution path.
 
 ---
+## 🏆 Project Testing Results
+
+The implementation achieved a perfect automated assessment score.
+
+**Final Score: 120/120 (100%)**
+
+![Project 3 Test Results](docs/Screenshots/01-tests-120-of-120.png)
+
+## 📊 AWS X-Ray Distributed Tracing
+
+The AWS X-Ray Service Map demonstrates the multi-agent execution architecture, including the Orchestrator, specialist workers, and policy Knowledge Base retrieval nodes.
+
+![NovaMart X-Ray Service Map](docs/Screenshots/02-xray-trace-map.png)
+
+**Note:** These screenshots document the original tested implementation. The revised public portfolio code has not been independently redeployed or retested.
 
 ## ⚙️ Deployment Overview
 
@@ -564,13 +579,8 @@ This project demonstrates knowledge of:
 
 ## 📚 Project Background
 
-Developed as part of the Udacity AWS AI Engineering learning programme.
-
 The project explores enterprise multi-agent architectures using AWS-managed AI services.
 
-**Starter project:**
-
-https://github.com/udacity/cd14764-aws-agentic-c3-classroom/tree/main/project
 
 **Documentation:**
 
@@ -582,7 +592,7 @@ https://github.com/udacity/cd14764-aws-agentic-c3-classroom/tree/main/project
 
 ## 👤 Author
 
-**Jameeli**
+**Jameeli2**
 
 AI Engineering | Agentic AI | Multi-Agent Systems | AWS Cloud | Python
 
