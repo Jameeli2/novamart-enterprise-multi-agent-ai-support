@@ -460,13 +460,13 @@ The implementation achieved a perfect automated assessment score.
 
 **Final Score: 120/120 (100%)**
 
-![Project 3 Test Results](docs/Screenshots/01-tests-120-of-120.png)
+![Project 3 Test Results](docs/Screenshots/01-tests-120-of-120.png.png)
 
 ## 📊 AWS X-Ray Distributed Tracing
 
 The AWS X-Ray Service Map demonstrates the multi-agent execution architecture, including the Orchestrator, specialist workers, and policy Knowledge Base retrieval nodes.
 
-![NovaMart X-Ray Service Map](docs/Screenshots/02-xray-trace-map.png)
+![NovaMart X-Ray Service Map](docs/Screenshots/02-xray-trace-map.png.png)
 
 **Note:** These screenshots document the original tested implementation. The revised public portfolio code has not been independently redeployed or retested.
 
