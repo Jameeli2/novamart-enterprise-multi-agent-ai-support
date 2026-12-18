@@ -1,0 +1,16 @@
+{
+  "name": "novamart-multi-agent",
+  "runtimes": [
+    {
+      "name": "novamart-runtime",
+      "build": "CodeZip",
+      "entrypoint": "agent_orchestrator.py",
+      "codeLocation": "build/runtime/",
+      "runtimeVersion": "PYTHON_3_12",
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP",
+      "instrumentation": {"enableOtel": false},
+      "envVars": []
+    }
+  ]
+}
